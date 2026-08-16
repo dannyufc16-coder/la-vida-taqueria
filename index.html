@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Vida Taqueria | Rockwall, TX</title>
+    <style>
+        :root {
+            --bg-dark: #120b0c;
+            --card-bg: #1e1315;
+            --accent-red: #c0392b;
+            --accent-gold: #f39c12;
+            --accent-green: #27ae60;
+            --text-white: #ffffff;
+            --text-muted: #d1c4c6;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-white);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(rgba(18, 11, 12, 0.85), rgba(18, 11, 12, 0.85)), #3b0d11;
+            text-align: center;
+            padding: 3rem 1rem;
+            border-bottom: 4px solid var(--accent-red);
+        }
+
+        .brand-title {
+            font-size: 3.2rem;
+            font-weight: 900;
+            color: var(--accent-gold);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 6px #000;
+        }
+
+        .sub-title {
+            color: var(--accent-red);
+            font-size: 1.5rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .tagline {
+            color: var(--text-muted);
+            font-style: italic;
+            font-size: 1.1rem;
+            margin-top: 0.5rem;
+        }
+
+        .info-bar {
+            background-color: var(--card-bg);
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            padding: 1.5rem;
+            max-width: 1000px;
+            margin: -20px auto 2rem;
+            border-radius: 8px;
+            border: 1px solid #3d2427;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+        }
+
+        .info-item {
+            margin: 0.5rem 1rem;
+            text-align: center;
+        }
+
+        .info-item strong {
+            color: var(--accent-gold);
+            display: block;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background-color: var(--accent-red);
+            color: var(--text-white);
+            padding: 0.8rem 2rem;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            margin-top: 1rem;
+            text-transform: uppercase;
+            transition: background 0.3s;
+        }
+
+        .cta-btn:hover {
+            background-color: #a02d22;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 1rem 3rem;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            color: var(--accent-gold);
+            border-bottom: 2px solid var(--accent-red);
+            padding-bottom: 0.5rem;
+            margin: 2.5rem 0 1.5rem;
+            text-transform: uppercase;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .menu-card {
+            background-color: var(--card-bg);
+            padding: 1.5rem;
+            border-radius: 6px;
+            border-left: 4px solid var(--accent-red);
+        }
+
+        .menu-card h3 {
+            color: var(--text-white);
+            font-size: 1.25rem;
+            margin-bottom: 0.8rem;
+            border-bottom: 1px solid #3d2427;
+            padding-bottom: 0.3rem;
+        }
+
+        .item-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.3rem;
+        }
+
+        .item-name {
+            font-weight: 600;
+        }
+
+        .item-price {
+            color: var(--accent-gold);
+            font-weight: bold;
+        }
+
+        .item-desc {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-bottom: 0.8rem;
+        }
+
+        .badge {
+            background-color: var(--accent-green);
+            color: #fff;
+            font-size: 0.75rem;
+            padding: 2px 6px;
+            border-radius: 3px;
+            margin-left: 5px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background-color: #080505;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            border-top: 1px solid #281719;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="brand-title">La Vida Taqueria</h1>
+        <p class="sub-title">Rockwall, TX</p>
+        <p class="tagline">Authentic Mexican Food, Handcrafted Desserts & Full Bar</p>
+        <a href="tel:4693141042" class="cta-btn">Call to Order: (469) 314-1042</a>
+    </header>
+
+    <div class="info-bar">
+        <div class="info-item">
+            <strong>Location</strong>
+            3084 N Goliad St #110, Rockwall, TX 75087
+        </div>
+        <div class="info-item">
+            <strong>Phone</strong>
+            (469) 314-1042
+        </div>
+        <div class="info-item">
+            <strong>Hours</strong>
+            Mon–Sun: 10:00 AM – 10:00 PM
+        </div>
+    </div>
+
+    <div class="container">
+
+        <!-- Breakfast Section -->
+        <h2 class="section-title">Breakfast <span style="font-size: 1rem; color: var(--text-muted);">(Sat & Sun, 8am–11am)</span></h2>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <h3>Breakfast Dishes</h3>
+                <div class="item-row"><span class="item-name">Breakfast Tacos</span><span class="item-price">$3.49</span></div>
+                <div class="item-desc">Choice of protein served with eggs, cheese, and potatoes.</div>
+
+                <div class="item-row"><span class="item-name">Breakfast Burritos</span><span class="item-price">$9.99</span></div>
+                <div class="item-desc">Choice of protein served with eggs, potatoes, and cheese.</div>
+
+                <div class="item-row"><span class="item-name">Chilaquiles</span><span class="item-price">$12.99</span></div>
+                <div class="item-desc">Crispy tortilla chips tossed in choice of protein and salsa (red or green), topped with crema, queso fresca, onions, cilantro, served with eggs.</div>
+            </div>
+
+            <div class="menu-card">
+                <h3>Breakfast Proteins</h3>
+                <p class="item-desc" style="font-size: 0.95rem; color: var(--text-white);">
+                    Asada • Al Pastor • Chorizo • Chicken • Bacon • Carnitas • Barbacoa • Salchicha • Jamon
+                </p>
+            </div>
+        </div>
+
+        <!-- Starters & Tacos Section -->
+        <h2 class="section-title">Starters & Tacos</h2>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <h3>Starters & Sides</h3>
+                <div class="item-row"><span class="item-name">Guacamole</span><span class="item-price">$7.99</span></div>
+                <div class="item-row"><span class="item-name">Queso</span><span class="item-price">$7.99</span></div>
+                <div class="item-row"><span class="item-name">Nachos</span><span class="item-price">$12.99</span></div>
+                <div class="item-desc">Served with protein, queso, sour cream, pico de gallo, jalapeño, guacamole.</div>
+                <div class="item-row"><span class="item-name">Elote</span><span class="item-price">$4.99</span></div>
+                <div class="item-row"><span class="item-name">Chips & Salsa</span><span class="item-price">$4.99</span></div>
+                <div class="item-row"><span class="item-name">Asada Fries</span><span class="item-price">$14.99</span></div>
+                <div class="item-row"><span class="item-name">Fries</span><span class="item-price">$4.99</span></div>
+                <div class="item-row"><span class="item-name">Rice / Beans</span><span class="item-price">$2.49</span></div>
+            </div>
+
+            <div class="menu-card">
+                <h3>Tacos & Platters</h3>
+                <div class="item-desc"><strong>Proteins:</strong> Asada, Barbacoa, Carnitas, Chicken, Al Pastor</div>
+                <div class="item-row"><span class="item-name">A La Carte Taco</span><span class="item-price">$3.49</span></div>
+                <div class="item-row"><span class="item-name">Taco Special</span><span class="item-price">$12.99</span></div>
+                <div class="item-desc">3 Tacos with rice and refried or charro beans.</div>
+                <div class="item-row"><span class="item-name">5 Tacos Platter</span><span class="item-price">$13.99</span></div>
+                <div class="item-row"><span class="item-name">10 Tacos Platter</span><span class="item-price">$26.99</span></div>
+                <div class="item-row"><span class="item-name">20 Tacos Platter</span><span class="item-price">$49.99</span></div>
+                <div class="item-row"><span class="item-name">50 Tacos Platter</span><span class="item-price">$114.99</span></div>
+            </div>
+
+            <div class="menu-card">
+                <h3>Specialty Tacos (3 Tacos)</h3>
+                <div class="item-row"><span class="item-name">Quesa Birra</span><span class="item-price">$13.99</span></div>
+                <div class="item-row"><span class="item-name">Shrimp</span><span class="item-price">$14.99</span></div>
+                <div class="item-row"><span class="item-name">Mushroom (Veggie)</span><span class="item-price">$13.99</span></div>
+                <div class="item-row"><span class="item-name">Prime Rib Eye</span><span class="item-price">$18.99</span></div>
+            </div>
+        </div>
+
+        <!-- Mains & Specials -->
+        <h2 class="section-title">Burritos, Fajitas & Specials</h2>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <h3>Burritos & Tortas</h3>
+                <div class="item-row"><span class="item-name">Burrito</span><span class="item-price">$12.99</span></div>
+                <div class="item-desc">Choice of protein, rice, beans, and cheese.</div>
+                <div class="item-row"><span class="item-name">Mega California Burrito</span><span class="item-price">$15.99</span></div>
+                <div class="item-desc">Carne Asada, French fries, pico de gallo, guacamole, sour cream.</div>
+                <div class="item-row"><span class="item-name">Torta</span><span class="item-price">$13.99</span></div>
+                <div class="item-desc">Choice of protein served with fries.</div>
+                <div class="item-row"><span class="item-name">Quesadilla</span><span class="item-price">$13.99</span></div>
+                <div class="item-row"><span class="item-name">Mega Quesa Birra Quesadilla</span><span class="item-price">$16.99</span></div>
+                <div class="item-row"><span class="item-name">Bowls</span><span class="item-price">$12.99</span></div>
+            </div>
+
+            <div class="menu-card">
+                <h3>Fajita Skillets & Soups</h3>
+                <div class="item-row"><span class="item-name">Chicken Fajita Skillet</span><span class="item-price">$16.99</span></div>
+                <div class="item-row"><span class="item-name">Steak Fajita Skillet</span><span class="item-price">$19.99</span></div>
+                <div class="item-row"><span class="item-name">Shrimp Fajita Skillet</span><span class="item-price">$19.99</span></div>
+                <div class="item-row"><span class="item-name">Duo Skillet</span><span class="item-price">$23.99</span></div>
+                <div class="item-row"><span class="item-name">Trio Skillet</span><span class="item-price">$25.99</span></div>
+                <hr style="border-color:#3d2427; margin: 0.5rem 0;">
+                <div class="item-row"><span class="item-name">Chicken Tortilla Soup</span><span class="item-price">$7.99</span></div>
+                <div class="item-row"><span class="item-name">Birria Patty Melt Combo</span><span class="item-price">$14.99</span></div>
+                <div class="item-row"><span class="item-name">Gordita / Sope</span><span class="item-price">$4.99</span></div>
+                <div class="item-row"><span class="item-name">Gordita / Sope Combo</span><span class="item-price">$12.99</span></div>
+            </div>
+        </div>
+
+        <!-- Desserts -->
+        <h2 class="section-title">Handcrafted Desserts</h2>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <h3>Sweet Treats</h3>
+                <div class="item-row"><span class="item-name">Churro</span><span class="item-price">$2.49</span></div>
+                <div class="item-row"><span class="item-name">Dozen Churros</span><span class="item-price">$24.99</span></div>
+                <div class="item-row"><span class="item-name">Churro w/ Ice Cream</span><span class="item-price">$6.99</span></div>
+                <div class="item-row"><span class="item-name">Banana Split</span><span class="item-price">$9.99</span></div>
+                <div class="item-row"><span class="item-name">Banana Churro Split</span><span class="item-price">$12.99</span></div>
+                <div class="item-row"><span class="item-name">Crepes / w/ Ice Cream</span><span class="item-price">$7.99 / $9.99</span></div>
+                <div class="item-row"><span class="item-name">Fresas Con Crema</span><span class="item-price">$7.99</span></div>
+                <div class="item-row"><span class="item-name">Mangonada / Micheagua</span><span class="item-price">$7.99</span></div>
+            </div>
+
+            <div class="menu-card">
+                <h3>Specialty Desserts</h3>
+                <div class="item-row"><span class="item-name">Dubai Chocolate Strawberry Cup</span><span class="item-price">$12.99</span></div>
+                <div class="item-row"><span class="item-name">Dubai Chocolate Crepe</span><span class="item-price">$12.99</span></div>
+                <div class="item-row"><span class="item-name">Dubai Chocolate Crepe w/ Ice Cream</span><span class="item-price">$14.99</span></div>
+                <div class="item-row"><span class="item-name">Fried Oreos (5 CT)</span><span class="item-price">$6.99</span></div>
+                <div class="item-row"><span class="item-name">Fried Oreos w/ Ice Cream</span><span class="item-price">$8.99</span></div>
+                <div class="item-row"><span class="item-name">Milkshakes / Frappuccino</span><span class="item-price">$7.99 / $6.99</span></div>
+                <div class="item-row"><span class="item-name">Bionicos</span><span class="item-price">$8.99</span></div>
+            </div>
+        </div>
+
+        <!-- Bar & Happy Hour -->
+        <h2 class="section-title">Bar Menu & Happy Hour</h2>
+        <div class="menu-grid">
+            <div class="menu-card" style="border-left-color: var(--accent-gold);">
+                <h3>Happy Hour Specials <span class="badge">MON-THU 1PM-5PM</span></h3>
+                <div class="item-row"><span class="item-name">$3 OFF Cocktails</span></div>
+                <div class="item-row"><span class="item-name">$2 OFF Draft / Bottle Beer</span></div>
+                <div class="item-row"><span class="item-name">$3 OFF Glass of Wine</span></div>
+            </div>
+
+            <div class="menu-card">
+                <h3>Cocktails ($10.00)</h3>
+                <p class="item-desc">
+                    Frozen Margarita • Frescarita • Jalapeño Margarita • Jamaica Margarita • Mango Pineapple Margarita • Espresso Martini • Mule • Mexican Martini • Old Fashioned • Lavida Ranch Water
+                </p>
+            </div>
+
+            <div class="menu-card">
+                <h3>Beer & Spirits</h3>
+                <div class="item-row"><span class="item-name">Domestic Beers</span><span class="item-price">$4.99</span></div>
+                <div class="item-row"><span class="item-name">Imported Beers</span><span class="item-price">$5.99</span></div>
+                <div class="item-row"><span class="item-name">High Noon Seltzer</span><span class="item-price">$7.99</span></div>
+                <div class="item-row"><span class="item-name">Michelada</span><span class="item-price">$10.00</span></div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 La Vida Taqueria. All Rights Reserved.</p>
+        <p>3084 N Goliad St #110, Rockwall, TX 75087 | (469) 314-1042</p>
+    </footer>
+
+</body>
+</html>
